@@ -1,0 +1,81 @@
+[gd_scene load_steps=10 format=3 uid="uid://bxfbgqxnrghtr"]
+
+[ext_resource type="Texture2D" uid="uid://d5ppaongpod5" path="res://togforside.jpg" id="1_3u0h3"]
+[ext_resource type="Script" uid="uid://d3eymwyh76n07" path="res://faktiske_startscene.gd" id="2_start"]
+[ext_resource type="Texture2D" uid="uid://72ma3gsydr7u" path="res://blåtfelt.webp" id="3_83wmb"]
+[ext_resource type="FontFile" uid="uid://dnux3li4myufu" path="res://Cinzel-VariableFont_wght.ttf" id="4_sl5go"]
+[ext_resource type="Texture2D" uid="uid://cuvwe0nqujvqg" path="res://principia_title.webp" id="5_40y1m"]
+[ext_resource type="Texture2D" uid="uid://daknpunooyibu" path="res://forside2.png" id="6_nfvp6"]
+
+[sub_resource type="Theme" id="Theme_3u0h3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_40y1m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_sl5go"]
+
+[node name="Control2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_start")
+
+[node name="Togforside" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(576, 324)
+scale = Vector2(1.7916, 1.8)
+texture = ExtResource("1_3u0h3")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 456.0
+offset_top = 479.0
+offset_right = 684.0
+offset_bottom = 550.0
+theme = SubResource("Theme_3u0h3")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_40y1m")
+text = "Start Spil"
+
+[node name="Blåtfelt" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(582, 465)
+scale = Vector2(0.609626, 0.203209)
+texture = ExtResource("3_83wmb")
+
+[node name="Label" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 501.0
+offset_top = 430.0
+offset_right = 662.0
+offset_bottom = 521.0
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_sl5go")
+theme_override_font_sizes/font_size = 57
+theme_override_styles/normal = SubResource("StyleBoxEmpty_sl5go")
+text = "Start"
+
+[node name="Spil_titel" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 99.0
+offset_top = 132.0
+offset_right = 1022.0
+offset_bottom = 294.0
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0.690196, 0.137255, 1)
+theme_override_fonts/font = ExtResource("4_sl5go")
+theme_override_font_sizes/font_size = 100
+text = "spil titel idk man"
+
+[node name="PrincipiaTitle" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(597, 206)
+texture = ExtResource("5_40y1m")
+
+[node name="Forside2" type="Sprite2D" parent="."]
+position = Vector2(575.75, 324)
+scale = Vector2(1.0013, 1)
+texture = ExtResource("6_nfvp6")

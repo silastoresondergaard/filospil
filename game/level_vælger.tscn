@@ -1,0 +1,755 @@
+[gd_scene load_steps=31 format=3 uid="uid://evtcdkt8lrcb"]
+
+[ext_resource type="Texture2D" uid="uid://d5ppaongpod5" path="res://togforside.jpg" id="1_anbce"]
+[ext_resource type="Texture2D" uid="uid://72ma3gsydr7u" path="res://blåtfelt.webp" id="2_vcigr"]
+[ext_resource type="Script" uid="uid://b275itcxp5rvp" path="res://level_vælger.gd" id="3_lvl"]
+[ext_resource type="Texture2D" uid="uid://cu57xwcib6qgg" path="res://menuknap.webp" id="4_lvl"]
+[ext_resource type="FontFile" uid="uid://dnux3li4myufu" path="res://Cinzel-VariableFont_wght.ttf" id="4_vfd8v"]
+[ext_resource type="Texture2D" uid="uid://cysxmx832g532" path="res://Missionknap2.png" id="6_wuu24"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wuu24"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ljppw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vfd8v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lvl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wuu24"]
+bg_color = Color(0.101961, 0.0705882, 0.0196078, 0.968627)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.521569, 0.360784, 0.101961, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8jx6p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kr7o0"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vddxh"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pv748"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_foabw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gooxt"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nknxb"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ilsrw"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dno1j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tdaa7"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gbrn6"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u50ib"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2ura1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5jlc0"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jqj72"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_erkgg"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_guide"]
+bg_color = Color(0.08, 0.05, 0.01, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mission"]
+bg_color = Color(0.03, 0.08, 0.03, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.615686, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+bg_color = Color(0.08, 0.1, 0.08, 0.95)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Control2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_lvl")
+
+[node name="Togforside" type="Sprite2D" parent="."]
+modulate = Color(0.45, 0.45, 0.45, 1)
+position = Vector2(576, 324)
+scale = Vector2(1.7916, 1.8)
+texture = ExtResource("1_anbce")
+
+[node name="Button_level_1" type="Button" parent="."]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 191.0
+offset_right = 272.0
+offset_bottom = 315.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wuu24")
+
+[node name="Level_1" type="Sprite2D" parent="Button_level_1"]
+position = Vector2(66.2908, 61.9626)
+scale = Vector2(0.402624, 0.379479)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_1/Level_1"]
+offset_left = -41.2612
+offset_top = -122.597
+offset_right = 49.7388
+offset_bottom = 148.403
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "1"
+
+[node name="Button_level_2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 192.0
+offset_right = 502.0
+offset_bottom = 308.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ljppw")
+
+[node name="Level_2" type="Sprite2D" parent="Button_level_2"]
+position = Vector2(63.139, 56.9111)
+scale = Vector2(0.391118, 0.357813)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_2/Level_2"]
+offset_left = -64.8843
+offset_top = -128.359
+offset_right = 108.116
+offset_bottom = 142.641
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "2"
+
+[node name="Button_level_3" type="Button" parent="."]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 188.0
+offset_right = 734.0
+offset_bottom = 304.0
+
+[node name="Level_3" type="Sprite2D" parent="Button_level_3"]
+position = Vector2(64.139, 58.411)
+scale = Vector2(0.38577, 0.349792)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_3/Level_3"]
+offset_left = -59.4835
+offset_top = -122.399
+offset_right = 108.517
+offset_bottom = 148.601
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "3"
+
+[node name="Button_level_4" type="Button" parent="."]
+layout_mode = 0
+offset_left = 845.0
+offset_top = 188.0
+offset_right = 971.0
+offset_bottom = 304.0
+
+[node name="Level_4" type="Sprite2D" parent="Button_level_4"]
+position = Vector2(64.139, 58.411)
+scale = Vector2(0.38577, 0.349792)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_4/Level_4"]
+offset_left = -59.4835
+offset_top = -122.399
+offset_right = 108.517
+offset_bottom = 148.601
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "4"
+
+[node name="Button_level_5" type="Button" parent="."]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 400.0
+offset_right = 272.0
+offset_bottom = 516.0
+disabled = true
+
+[node name="Level_5" type="Sprite2D" parent="Button_level_5"]
+position = Vector2(64.139, 58.411)
+scale = Vector2(0.38577, 0.349792)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_5/Level_5"]
+offset_left = -59.4835
+offset_top = -122.399
+offset_right = 108.517
+offset_bottom = 148.601
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "5"
+
+[node name="Button_level_6" type="Button" parent="."]
+layout_mode = 0
+offset_left = 371.0
+offset_top = 400.0
+offset_right = 502.0
+offset_bottom = 516.0
+disabled = true
+
+[node name="Level_6" type="Sprite2D" parent="Button_level_6"]
+position = Vector2(64.139, 58.411)
+scale = Vector2(0.38577, 0.349792)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_6/Level_6"]
+offset_left = -59.4835
+offset_top = -122.399
+offset_right = 108.517
+offset_bottom = 148.601
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "6"
+
+[node name="Button_level_7" type="Button" parent="."]
+layout_mode = 0
+offset_left = 608.0
+offset_top = 400.0
+offset_right = 734.0
+offset_bottom = 516.0
+disabled = true
+
+[node name="Level_7" type="Sprite2D" parent="Button_level_7"]
+position = Vector2(64.139, 58.411)
+scale = Vector2(0.38577, 0.349792)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_7/Level_7"]
+offset_left = -59.4835
+offset_top = -122.399
+offset_right = 108.517
+offset_bottom = 148.601
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "7"
+
+[node name="Button_level_8" type="Button" parent="."]
+layout_mode = 0
+offset_left = 845.0
+offset_top = 400.0
+offset_right = 971.0
+offset_bottom = 516.0
+disabled = true
+
+[node name="Level_8" type="Sprite2D" parent="Button_level_8"]
+position = Vector2(64.139, 58.411)
+scale = Vector2(0.38577, 0.349792)
+texture = ExtResource("2_vcigr")
+
+[node name="Label" type="Label" parent="Button_level_8/Level_8"]
+offset_left = -59.4835
+offset_top = -122.399
+offset_right = 108.517
+offset_bottom = 148.601
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 200
+text = "8"
+
+[node name="Menuknap" type="Sprite2D" parent="."]
+position = Vector2(1102, 49)
+scale = Vector2(0.314171, 0.315508)
+texture = ExtResource("4_lvl")
+
+[node name="Button" type="Button" parent="Menuknap"]
+modulate = Color(1, 1, 1, 0)
+offset_left = -124.0
+offset_top = -120.0
+offset_right = 121.0
+offset_bottom = 127.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vfd8v")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lvl")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+process_mode = 3
+
+[node name="PauseMenu" type="Panel" parent="CanvasLayer"]
+visible = false
+offset_left = 423.0
+offset_top = 164.0
+offset_right = 727.0
+offset_bottom = 473.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_wuu24")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PauseMenu"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="TitelLabel" type="Label" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.85098, 0.65098, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 28
+text = "Menu"
+horizontal_alignment = 1
+
+[node name="FortsætKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.85098, 0.65098, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8jx6p")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kr7o0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vddxh")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pv748")
+text = "Fortsæt"
+
+[node name="AfslutKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.85098, 0.65098, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_foabw")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gooxt")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nknxb")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ilsrw")
+text = "Afslut spil"
+
+[node name="GenstarKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.85098, 0.65098, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_dno1j")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tdaa7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_gbrn6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_u50ib")
+text = "Genstart spil"
+
+[node name="FilosofiGuideKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.85098, 0.65098, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_2ura1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5jlc0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqj72")
+theme_override_styles/normal = SubResource("StyleBoxFlat_erkgg")
+text = "Filosofi Guide"
+
+[node name="GuidePanel" type="Panel" parent="CanvasLayer"]
+visible = false
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 1112.0
+offset_bottom = 628.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_guide")
+
+[node name="GuideTitel" type="Label" parent="CanvasLayer/GuidePanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 900.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.9, 0.72, 0.15, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 28
+text = "Filosofi Guide"
+
+[node name="LukGuideKnap" type="Button" parent="CanvasLayer/GuidePanel"]
+layout_mode = 0
+offset_left = 970.0
+offset_top = 10.0
+offset_right = 1060.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.9, 0.72, 0.15, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 20
+text = "Luk"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/GuidePanel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 62.0
+offset_right = 1062.0
+offset_bottom = 598.0
+horizontal_scroll_mode = 0
+
+[node name="GuideTekst" type="RichTextLabel" parent="CanvasLayer/GuidePanel/ScrollContainer"]
+custom_minimum_size = Vector2(1040, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/normal_font = ExtResource("4_vfd8v")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+text = "[color=#e8b828]Olivia - Dydsetik[/color]
+Moral handler om at udvikle gode karaktertræk og dyder. Det rigtige valg er det en dydig person ville tage, retfærdigt, modigt og klogt.
+
+[color=#e8b828]Oskar - Nihilisme[/color]
+Ingenting har iboende mening eller værdi. Moral er en menneskeskabt illusion, Oskar ser ingen grund til at foretrække ét udfald frem for et andet.
+
+[color=#e8b828]Octavian - Baby (fremtidigt mord)[/color]
+Octavian er et uskyldigt barn, der endnu ikke forstår etik. Men du ved, at han i fremtiden vil tage livet af to andre. Hvad vejer mest, uskyld nu eller konsekvenser siden?
+
+[color=#e8b828]Annabella - Nytteetik[/color]
+Det rigtige valg maksimerer den samlede velfærd for flest mulige. Annabella ville vælge det udfald, der gavner flest, uanset hvem det rammer.
+
+[color=#e8b828]John - Kristendom[/color]
+Hvert menneskeliv er helligt og skabt i Guds billede. Næstekærlighed og tilgivelse er centrale dyder, man skal elske sin næste, også sin fjende.
+
+[color=#e8b828]Xiang - Buddhisme[/color]
+Målet er at mindske lidelse for alle levende væsener. Xiang søger medfølelse og indre ro fremfor personlig vinding eller hævn.
+
+[color=#e8b828]Mei - Solipsisme[/color]
+Kun ens egen bevidsthed er sikker på at eksistere. Andre menneskers indre liv kan ikke bevises. Mei er den eneste virkelighed hun kender med sikkerhed.
+
+[color=#e8b828]Børge - Pligtetik[/color]
+Moral handler om at følge universelle pligter, uanset konsekvenserne. Børge handler efter hvad der er pligtmæssigt rigtigt, ikke blot hvad der er nyttigt.
+
+[color=#e8b828]William - Machivellisme[/color]
+Magt og egennytte retfærdiggør alle midler. William er racist og handler pragmatisk for at fremme sine egne interesser, uden moralske skrupler.
+
+[color=#e8b828]Jens - Islam[/color]
+Guds vilje og islamisk lov guider alle handlinger. Solidaritet med trosfæller og barmhjertighed over for andre er centrale værdier.
+
+[color=#e8b828]Josefine - Radikal determinisme[/color]
+Alt er forudbestemt af årsag og virkning, fri vilje er en illusion. Josefine ser sine handlinger som uundgåelige konsekvenser af forudgående årsager.
+
+[color=#e8b828]Ellinor - Islamistisk ekstremisme[/color]
+En yderliggående tolkning af islam, der retfærdiggør vold og ekstreme handlinger for ideologiske mål. Ellinor er overbevist om sin sags retfærdighed.
+
+[color=#e8b828]Lautaro - Jødedom[/color]
+En religiøs og kulturel tradition med fokus på tora, etiske pligter og fællesskab. Lautaro bærer en arv med tusinders af års moralfilosofi."
+fit_content = true
+scroll_active = false
+
+[node name="MissionPanel" type="Panel" parent="CanvasLayer"]
+visible = false
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 1112.0
+offset_bottom = 628.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mission")
+
+[node name="MissionTitel" type="Label" parent="CanvasLayer/MissionPanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 900.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 28
+text = "Missioner"
+
+[node name="LukMissionKnap" type="Button" parent="CanvasLayer/MissionPanel"]
+layout_mode = 0
+offset_left = 970.0
+offset_top = 10.0
+offset_right = 1060.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 20
+text = "Luk"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/MissionPanel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 62.0
+offset_right = 1062.0
+offset_bottom = 598.0
+horizontal_scroll_mode = 0
+
+[node name="MissionerVBox" type="VBoxContainer" parent="CanvasLayer/MissionPanel/ScrollContainer"]
+custom_minimum_size = Vector2(1040, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="Mission1Panel" type="Panel" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="Mission1Titel" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission1Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 800.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.2, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 20
+text = "Den konsekvente utilitarian"
+
+[node name="Mission1Beskrivelse" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission1Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 46.0
+offset_right = 1020.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.85, 0.75, 0.55, 1)
+theme_override_font_sizes/font_size = 15
+text = "Træf altid det valg der redder flest liv på tværs af alle levels"
+
+[node name="Mission1Status" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission1Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 82.0
+offset_right = 400.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.5, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Ikke fuldført"
+
+[node name="Mission2Panel" type="Panel" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="Mission2Titel" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission2Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 800.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.2, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 20
+text = "Dræb så mange som muligt"
+
+[node name="Mission2Beskrivelse" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission2Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 46.0
+offset_right = 1020.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.85, 0.75, 0.55, 1)
+theme_override_font_sizes/font_size = 15
+text = "Træf altid det valg der slår flest ihjel på tværs af alle levels"
+
+[node name="Mission2Status" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission2Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 82.0
+offset_right = 400.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.5, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Ikke fuldført"
+
+[node name="Mission3Panel" type="Panel" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="Mission3Titel" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission3Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 800.0
+offset_bottom = 45.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.2, 1)
+theme_override_fonts/font = ExtResource("4_vfd8v")
+theme_override_font_sizes/font_size = 20
+text = "Redde alle teologier"
+
+[node name="Mission3Beskrivelse" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission3Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 46.0
+offset_right = 1020.0
+offset_bottom = 80.0
+theme_override_colors/font_color = Color(0.85, 0.75, 0.55, 1)
+theme_override_font_sizes/font_size = 15
+text = "Red John, Xiang, Jens, Ellinor og Lautaro i løbet af spillet"
+
+[node name="Mission3Status" type="Label" parent="CanvasLayer/MissionPanel/ScrollContainer/MissionerVBox/Mission3Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 82.0
+offset_right = 400.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.5, 0.5, 0.5, 1)
+theme_override_font_sizes/font_size = 14
+text = "Ikke fuldført"
+
+[node name="Missionknap2" type="Sprite2D" parent="."]
+position = Vector2(996, 50)
+scale = Vector2(0.32754, 0.304479)
+texture = ExtResource("6_wuu24")
+
+[node name="Button" type="Button" parent="Missionknap2"]
+modulate = Color(1, 1, 1, 0)
+offset_left = -124.0
+offset_top = -120.0
+offset_right = 121.0
+offset_bottom = 127.0
+theme_override_styles/focus = SubResource("StyleBoxEmpty_vfd8v")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lvl")

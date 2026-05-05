@@ -1,0 +1,163 @@
+[gd_scene load_steps=10 format=3 uid="uid://daws13vg18ege"]
+
+[ext_resource type="Script" uid="uid://c3kl5hljddf7" path="res://konsekvens_scene_level2.gd" id="1_lvl2"]
+[ext_resource type="Texture2D" uid="uid://72ma3gsydr7u" path="res://blåtfelt.webp" id="2_ny1y4"]
+[ext_resource type="Texture2D" uid="uid://qcl7xiveqbgg" path="res://level_bg.png" id="2_yu35p"]
+[ext_resource type="FontFile" uid="uid://dnux3li4myufu" path="res://Cinzel-VariableFont_wght.ttf" id="3_ocj3s"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_valg_panel"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.1, 0.07, 0.02, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_btn_focus"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lvl2")
+
+[node name="Baggrundtog1" type="Sprite2D" parent="."]
+modulate = Color(0.313726, 0.298039, 0.192157, 0.52549)
+position = Vector2(574, 324)
+texture = ExtResource("2_yu35p")
+
+[node name="Blåtfelt" type="Sprite2D" parent="."]
+position = Vector2(124, 49)
+scale = Vector2(0.639037, 0.251337)
+texture = ExtResource("2_ny1y4")
+
+[node name="LevendeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 3.0
+offset_right = 357.0
+offset_bottom = 53.0
+theme_override_colors/font_color = Color(0.2, 0.65, 0.2, 1)
+theme_override_fonts/font = ExtResource("3_ocj3s")
+theme_override_font_sizes/font_size = 24
+
+[node name="DødeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 47.0
+offset_right = 355.0
+offset_bottom = 97.0
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_ocj3s")
+theme_override_font_sizes/font_size = 24
+
+[node name="ValgPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 130.0
+offset_right = 965.0
+offset_bottom = 515.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_valg_panel")
+
+[node name="Label_valg1" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_ocj3s")
+theme_override_font_sizes/font_size = 18
+text = "Konsekvens tekst for valg 1"
+autowrap_mode = 3
+
+[node name="Label_valg2" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_ocj3s")
+theme_override_font_sizes/font_size = 18
+text = "Konsekvens tekst for valg 2"
+autowrap_mode = 3
+
+[node name="Label_timeout" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 415.0
+offset_right = 945.0
+offset_bottom = 505.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 0.8)
+theme_override_fonts/font = ExtResource("3_ocj3s")
+theme_override_font_sizes/font_size = 20
+text = "Timeout tekst"
+autowrap_mode = 3
+
+[node name="FortsætKnap" type="Button" parent="."]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 526.0
+offset_right = 712.0
+offset_bottom = 578.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_ocj3s")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/focus = SubResource("StyleBoxEmpty_btn_focus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+text = "Fortsæt"

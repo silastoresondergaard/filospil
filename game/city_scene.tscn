@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://c0bpwwkvdquf0"]
+
+[ext_resource type="Script" uid="uid://djgm4wnxbq121" path="res://city_scene.gd" id="1_glskv"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_jmglo"]
+
+[node name="City_scene" type="Node2D"]
+script = ExtResource("1_glskv")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = -10.0
+offset_top = -6.0
+offset_right = 1217.0
+offset_bottom = 697.0
+texture = SubResource("CanvasTexture_jmglo")
+
+[node name="døde_label" type="Label" parent="."]
+offset_left = 463.0
+offset_top = 103.0
+offset_right = 642.0
+offset_bottom = 190.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+
+[node name="næste_problem_button" type="Button" parent="."]
+offset_left = 602.0
+offset_top = 289.0
+offset_right = 779.0
+offset_bottom = 383.0
+theme_override_font_sizes/font_size = 32
+text = "næste level"

@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://bw2laarg8sctg"]
+
+[ext_resource type="Texture2D" uid="uid://ce7dkook1a5vp" path="res://icon.svg" id="1_rhjsa"]
+
+[node name="karakter_2" type="Sprite2D"]
+scale = Vector2(1.22656, 1.17969)
+texture = ExtResource("1_rhjsa")
+
+[node name="karakter_2_button" type="Button" parent="."]
+offset_left = -59.9236
+offset_top = -63.1523
+offset_right = 64.0764
+offset_bottom = 59.8477

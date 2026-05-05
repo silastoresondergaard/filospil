@@ -1,0 +1,173 @@
+[gd_scene load_steps=10 format=3 uid="uid://dn5eo3rhmee58"]
+
+[ext_resource type="Script" uid="uid://bwb502w8ilolh" path="res://konsekvens_scene.gd" id="1_vuamw"]
+[ext_resource type="Texture2D" uid="uid://qcl7xiveqbgg" path="res://level_bg.png" id="2_s7l3a"]
+[ext_resource type="FontFile" uid="uid://dnux3li4myufu" path="res://Cinzel-VariableFont_wght.ttf" id="2_viss7"]
+[ext_resource type="Texture2D" uid="uid://72ma3gsydr7u" path="res://blåtfelt.webp" id="3_s7l3a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_valg_panel"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.1, 0.07, 0.02, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_btn_focus"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="konsekvens_scene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vuamw")
+tekst_valg1 = "[font_size=26][color=#e8b828]Du lod toget fortsætte[/color][/font_size]
+
+Annabella og Mei mistede livet.
+
+Annabella, barnet der endnu ikke kan forstå hvad døden betyder. Mei, solipsisten der troede hun var universets eneste sande bevidsthed og som fik bevist, at hun ikke var den eneste der eksisterer.
+
+At undlade at handle er stadig et valg."
+tekst_timeout = "[font_size=22][color=#e8b828]Du valgte ikke i tide[/color][/font_size]
+
+Toget fortsatte mod venstre, og Annabella og Mei mistede livet. Passivitet er også et valg og dens konsekvenser er ligeså reelle."
+
+[node name="Baggrundtog1" type="Sprite2D" parent="."]
+modulate = Color(0.313726, 0.298039, 0.192157, 0.52549)
+position = Vector2(574, 324)
+texture = ExtResource("2_s7l3a")
+
+[node name="Blåtfelt" type="Sprite2D" parent="."]
+position = Vector2(151, 67.25)
+scale = Vector2(0.786096, 0.319519)
+texture = ExtResource("3_s7l3a")
+
+[node name="LevendeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 61.0
+offset_right = 365.0
+offset_bottom = 111.0
+theme_override_colors/font_color = Color(0.2, 0.65, 0.2, 1)
+theme_override_fonts/font = ExtResource("2_viss7")
+theme_override_font_sizes/font_size = 24
+
+[node name="DødeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 16.0
+offset_right = 367.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_viss7")
+theme_override_font_sizes/font_size = 24
+
+[node name="ValgPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 130.0
+offset_right = 965.0
+offset_bottom = 515.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_valg_panel")
+
+[node name="Label_valg1" type="RichTextLabel" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 408.0
+theme_override_colors/default_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/normal_font = ExtResource("2_viss7")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+scroll_active = false
+
+[node name="Label_valg2" type="RichTextLabel" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 408.0
+theme_override_colors/default_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/normal_font = ExtResource("2_viss7")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+scroll_active = false
+
+[node name="Label_timeout" type="RichTextLabel" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 413.0
+offset_right = 945.0
+offset_bottom = 515.0
+theme_override_colors/default_color = Color(0.95, 0.85, 0.65, 0.8)
+theme_override_fonts/normal_font = ExtResource("2_viss7")
+theme_override_font_sizes/normal_font_size = 17
+bbcode_enabled = true
+scroll_active = false
+
+[node name="FortsætKnap" type="Button" parent="."]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 526.0
+offset_right = 712.0
+offset_bottom = 578.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("2_viss7")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/focus = SubResource("StyleBoxEmpty_btn_focus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+text = "Fortsæt"

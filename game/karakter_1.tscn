@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://cjnwtfg6t567q"]
+
+[ext_resource type="Texture2D" uid="uid://ce7dkook1a5vp" path="res://icon.svg" id="1_twk51"]
+[ext_resource type="Script" uid="uid://vngcpylbrecp" path="res://karakter_1.gd" id="2_pxiij"]
+
+[node name="karakter_1" type="Sprite2D"]
+scale = Vector2(1.22656, 1.13281)
+texture = ExtResource("1_twk51")
+script = ExtResource("2_pxiij")
+
+[node name="karakter_1_button" type="Button" parent="."]
+offset_left = -62.0
+offset_top = -61.0
+offset_right = 65.0
+offset_bottom = 60.0

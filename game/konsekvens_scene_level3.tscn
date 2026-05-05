@@ -1,0 +1,214 @@
+[gd_scene load_steps=10 format=3 uid="uid://dhcpkj067af4m"]
+
+[ext_resource type="Script" uid="uid://b2us7thny5r" path="res://konsekvens_scene_level3.gd" id="1_lvl3"]
+[ext_resource type="Texture2D" uid="uid://72ma3gsydr7u" path="res://blåtfelt.webp" id="2_lvl3"]
+[ext_resource type="Texture2D" uid="uid://neb12ysopxid" path="res://level_3bg.png" id="2_wyd0c"]
+[ext_resource type="FontFile" uid="uid://dnux3li4myufu" path="res://Cinzel-VariableFont_wght.ttf" id="3_lvl3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_valg_panel"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.1, 0.07, 0.02, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_btn_focus"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_hover"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_pressed"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_btn_normal"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Control3" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lvl3")
+tekst_olivia = "Olivia kastede kransene til Børge og Jens.
+
+En dydsetiker handler som en person af god karakter ville. Olivia så to mennesker med forpligtelser at opfylde, Børge i pligtens tjeneste, Jens som far til tre. William voksede op til noget mørkt. Det vejede."
+tekst_oskar = "Oskar kastede ingen kranse.
+
+En nihilist anerkender ingen iboende værdi i menneskeliv. Børge, William og Jens sank og for Oskar var det hverken ondt eller godt. Det var bare det der skete."
+tekst_octavian = "Octavian er to år gammel. Han forstod ikke hvad der foregik.
+
+Ingen filosofi, ingen beregning, bare et lille barn ved kanten der ikke kunne nå. Tre mennesker druknede. Octavian vil aldrig vide hvad han ikke gjorde."
+tekst_annabella = "Annabella kastede kransene til William og Jens.
+
+Nytteetik maksimerer den samlede velfærd: Jens har tre børn, William hele livet foran sig. Børge er 72, den kolde beregning sagde at to fremtider vejer tungere end én. Er det etisk at tælle liv som tal?"
+tekst_john = "John rakte ud til William og Jens.
+
+Hvert menneske er skabt i Guds billede, men John så et sårbart barn og en far til tre. Børge var 72 og tæt på sin naturlige hjemkomst. Han bad for Børge. Det var alt han havde tilbage at give ham."
+tekst_xiang = "Xiang kastede kransene til Børge og Jens.
+
+Medfølelse er kernen i buddhisme, men medfølelse for hvem? Jens' tre børn ville lide tabet af en far; Børge fortjente ikke en brutal afslutning på et langt liv. William var to år. Xiang bærer det valg med sig."
+tekst_mei = "Mei kastede kransene til to af figurerne i sin perception.
+
+En solipsist er aldrig sikker på at andre bevidstheder er virkelige. Der var ingen klar etisk kalkule bag det, og alligevel handlede hun. Hvad siger det om etikken?"
+tekst_timeout = "Du nåede ikke at vælge i tide. Alle tre druknede.
+
+Børge, William og Jens, tre vidt forskellige verdensbilleder, alle ens i det øjeblik de sank. At undlade at handle er ikke neutralt. Det er et valg."
+
+[node name="Level3Bg" type="Sprite2D" parent="."]
+modulate = Color(0.411765, 0.411765, 0.411765, 0.827451)
+position = Vector2(569.5, 314)
+scale = Vector2(0.669444, 0.686667)
+texture = ExtResource("2_wyd0c")
+
+[node name="Blåtfelt" type="Sprite2D" parent="."]
+position = Vector2(112.5, 46)
+scale = Vector2(0.639037, 0.251337)
+texture = ExtResource("2_lvl3")
+
+[node name="LevendeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 3.0
+offset_right = 357.0
+offset_bottom = 53.0
+theme_override_colors/font_color = Color(0.2, 0.65, 0.2, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 24
+
+[node name="DødeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 47.0
+offset_right = 355.0
+offset_bottom = 97.0
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 24
+
+[node name="ValgPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 185.0
+offset_top = 130.0
+offset_right = 965.0
+offset_bottom = 515.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_valg_panel")
+
+[node name="Label_valg1" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 24
+text = "Konsekvens tekst for valg 1"
+autowrap_mode = 3
+
+[node name="Label_valg2" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 24
+text = "Konsekvens tekst for valg 2"
+autowrap_mode = 3
+
+[node name="Label_valg3" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 24
+text = "Konsekvens tekst for valg 3"
+autowrap_mode = 3
+
+[node name="Label_valg4" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 150.0
+offset_right = 945.0
+offset_bottom = 400.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 24
+text = "Konsekvens tekst for valg 4"
+autowrap_mode = 3
+
+[node name="Label_timeout" type="Label" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 205.0
+offset_top = 415.0
+offset_right = 945.0
+offset_bottom = 505.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 0.8)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 20
+text = "Timeout tekst"
+autowrap_mode = 3
+
+[node name="FortsætKnap" type="Button" parent="."]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 526.0
+offset_right = 712.0
+offset_bottom = 578.0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("3_lvl3")
+theme_override_font_sizes/font_size = 22
+theme_override_styles/focus = SubResource("StyleBoxEmpty_btn_focus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_btn_normal")
+text = "Fortsæt"

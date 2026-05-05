@@ -1,0 +1,791 @@
+[gd_scene load_steps=51 format=3 uid="uid://erknrn4xh8rn"]
+
+[ext_resource type="Script" uid="uid://x0fmamqsa7iv" path="res://problem_2.gd" id="1_bag0y"]
+[ext_resource type="Texture2D" uid="uid://dawnfu8jhyf47" path="res://baggrundtog1.webp" id="2_bag0y"]
+[ext_resource type="Texture2D" uid="uid://qcl7xiveqbgg" path="res://level_bg.png" id="2_wkcoe"]
+[ext_resource type="Script" uid="uid://bhxiomwi4mlfa" path="res://path_follow_2.gd" id="3_fie1f"]
+[ext_resource type="Script" uid="uid://ctx3wrm1yok6y" path="res://path_follow_2d.gd" id="5_xuqd3"]
+[ext_resource type="Texture2D" uid="uid://72ma3gsydr7u" path="res://blåtfelt.webp" id="6_8jeus"]
+[ext_resource type="Texture2D" uid="uid://cu57xwcib6qgg" path="res://menuknap.webp" id="7_p2mn"]
+[ext_resource type="Texture2D" uid="uid://bccsl43b1giqw" path="res://togflipper.webp" id="8_xuqd3"]
+[ext_resource type="FontFile" uid="uid://dnux3li4myufu" path="res://Cinzel-VariableFont_wght.ttf" id="10_odeeq"]
+[ext_resource type="Texture2D" uid="uid://d02fxm4qau1ng" path="res://ka_1.webp" id="11_ib6vf"]
+[ext_resource type="Texture2D" uid="uid://dmpiy7nb0j5wb" path="res://ka_2.webp" id="12_rgwel"]
+[ext_resource type="Texture2D" uid="uid://duk0gptusgv1e" path="res://ka_3.webp" id="13_cqs88"]
+[ext_resource type="Texture2D" uid="uid://c6nktdb84vl3x" path="res://Blood stain effect/SheriffObo_BloodStain1.png" id="14_blood"]
+[ext_resource type="Texture2D" uid="uid://c8fv4ou00h6lx" path="res://Blood stain effect/SheriffObo_BloodStain2.png" id="15_blood"]
+[ext_resource type="Texture2D" uid="uid://5sbot66yxd8w" path="res://Blood stain effect/SheriffObo_BloodStain3.png" id="16_blood"]
+[ext_resource type="Texture2D" uid="uid://c78eshrxmqkgm" path="res://Blood stain effect/SheriffObo_BloodStain4.png" id="17_blood"]
+[ext_resource type="Texture2D" uid="uid://e7t1h726klbo" path="res://Blood stain effect/SheriffObo_BloodStain5.png" id="18_blood"]
+[ext_resource type="Texture2D" uid="uid://dt1vmackvlegu" path="res://Blood stain effect/SheriffObo_BloodStain6.png" id="19_blood"]
+[ext_resource type="Texture2D" uid="uid://bm7d15blfcugv" path="res://Blood stain effect/SheriffObo_BloodStain7.png" id="20_blood"]
+[ext_resource type="Texture2D" uid="uid://bl1wggoceg1xc" path="res://Blood stain effect/SheriffObo_BloodStain8.png" id="21_blood"]
+[ext_resource type="Texture2D" uid="uid://vgkbs5hkewsn" path="res://Blood stain effect/SheriffObo_BloodStain9.png" id="22_blood"]
+[ext_resource type="Texture2D" uid="uid://bd0762ipyf1op" path="res://Blood stain effect/SheriffObo_BloodStain10.png" id="23_blood"]
+[ext_resource type="Texture2D" uid="uid://bw5w24s0vdoks" path="res://train_2.png" id="24_1rqop"]
+[ext_resource type="Texture2D" uid="uid://djdb7yjqqpwyf" path="res://rope.webp" id="24_6ve56"]
+[ext_resource type="AudioStream" uid="uid://j0fnqxsbdkbc" path="res://toglyd.wav" id="24_toglyd"]
+[ext_resource type="Texture2D" uid="uid://dmj73t7p38f2y" path="res://frame_0.png" id="26_1rqop"]
+[ext_resource type="Texture2D" uid="uid://dwrandkpojmvy" path="res://frame_1.png" id="27_eo1b8"]
+[ext_resource type="Texture2D" uid="uid://bqkb1bmu8ne7b" path="res://frame_2.png" id="28_7sqcp"]
+[ext_resource type="Texture2D" uid="uid://dthwd55ti4qp0" path="res://frame_3.png" id="29_msn7m"]
+[ext_resource type="Texture2D" uid="uid://0ffct7ntew3i" path="res://frame_4.png" id="30_rxtx0"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_bag0y"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_timer_panel"]
+bg_color = Color(0.1, 0.07, 0.02, 0.93)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_timer_bg"]
+bg_color = Color(0.1, 0.06, 0.02, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_timer_fill"]
+bg_color = Color(0.82, 0.15, 0.08, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pause_panel"]
+bg_color = Color(0.1, 0.07, 0.02, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_inventory"]
+bg_color = Color(0.13, 0.09, 0.03, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_wt8qj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_knap_hover"]
+bg_color = Color(1, 1, 1, 0.22)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_knap_pressed"]
+bg_color = Color(0, 0, 0, 0.14)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xuqd3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pause_btn_hover"]
+bg_color = Color(0.36, 0.25, 0.08, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pause_btn_pressed"]
+bg_color = Color(0.1, 0.07, 0.02, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pause_btn_normal"]
+bg_color = Color(0.2, 0.14, 0.05, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.36, 0.1, 0.8)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_guide"]
+bg_color = Color(0.08, 0.05, 0.01, 0.98)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72, 0.52, 0.16, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_blood"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_blood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_blood")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Curve2D" id="Curve2D_ougo3"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 818, 952, 2.34776, 181.159, -2.34776, -181.159, 823, 621, 35.0844, 52.8194, -35.0844, -52.8194, 747, 340, 57.4636, 31.8023, -57.4636, -31.8023, 586, 208, 52, -23, -52, 23, 368, 197, 62.5946, -35.4268, -62.5946, 35.4268, 276, 242, 55.3241, -15.7093, -55.3241, 15.7093, 166, 294, 36.627, -2.39392, -36.627, 2.39392, 75, 307, 0, 0, 0, 0, -184, 305)
+}
+point_count = 9
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ryvb"]
+size = Vector2(157.465, 21.8925)
+
+[sub_resource type="Curve2D" id="Curve2D_odeeq"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 41.0976, 35.6495, 0.14413, 42.4417, -0.14413, -42.4417, 39.5169, -11.2156, -9.35035, 40.7251, 9.35035, -40.7251, 42.2831, -98.5368, -2.51838, 23.4243, 2.51838, -23.4243, 68.7595, -159.822, 28.1962, 39.2693, -28.1962, -39.2693, 36.7508, -265.168, 16.784, 9.50181, -16.784, -9.50181, -27.2667, -312.434, 35.6276, 0.300944, -35.6276, -0.300944, -121.317, -320.044, 21.0126, -9.85224, -21.0126, 9.85224, -180.197, -296.411, 38.8129, -5.65258, -38.8129, 5.65258, -251.723, -269.975, 0, 0, 0, 0, -363.556, -270.375)
+}
+point_count = 10
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h5mtn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_1rqop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_eo1b8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_7sqcp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_msn7m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_rxtx0")
+}],
+"loop": false,
+"name": &"leveranimation",
+"speed": 5.0
+}]
+
+[node name="problem_2" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bag0y")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -15.0
+offset_top = -11.0
+offset_right = 1157.0
+offset_bottom = 661.0
+texture = SubResource("CanvasTexture_bag0y")
+
+[node name="LevelBg" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+texture = ExtResource("2_wkcoe")
+
+[node name="Baggrundtog1" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(547.375, 283.062)
+scale = Vector2(0.976296, 0.886847)
+texture = ExtResource("2_bag0y")
+
+[node name="Toglyd" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("24_toglyd")
+
+[node name="NedtællingTimer" type="Timer" parent="."]
+wait_time = 90.0
+one_shot = true
+
+[node name="TimerPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 8.0
+offset_right = 776.0
+offset_bottom = 54.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_timer_panel")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TimerPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 5.0
+offset_right = -8.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="TidLabel" type="Label" parent="TimerPanel/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 15
+text = "TID"
+vertical_alignment = 1
+
+[node name="TimerBar" type="ProgressBar" parent="TimerPanel/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_styles/background = SubResource("StyleBoxFlat_timer_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_timer_fill")
+max_value = 90.0
+value = 90.0
+show_percentage = false
+
+[node name="Tooltip" type="PanelContainer" parent="."]
+visible = false
+z_index = 10
+layout_mode = 0
+
+[node name="TooltipLabel" type="Label" parent="Tooltip"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.8, 1)
+theme_override_font_sizes/font_size = 18
+autowrap_mode = 3
+
+[node name="ProblemPanel" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 339.0
+offset_right = 585.0
+offset_bottom = 462.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_pause_panel")
+
+[node name="ProblemLabel" type="Label" parent="ProblemPanel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 7.0
+offset_right = -10.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 16
+text = "Et løbsk tog raser mod Olivia (dydsetiker) og Oskar (nihilist) mens Octavian (baby) lige nu er sikker."
+autowrap_mode = 3
+
+[node name="InventoryBox" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 528.0
+offset_right = 546.0
+offset_bottom = 652.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_inventory")
+
+[node name="Knap1" type="Button" parent="."]
+z_index = 1
+layout_mode = 0
+offset_left = 7.0
+offset_top = 541.0
+offset_right = 105.0
+offset_bottom = 637.0
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_wt8qj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_knap_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_knap_pressed")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_wt8qj")
+
+[node name="Knap2" type="Button" parent="."]
+z_index = 1
+layout_mode = 0
+offset_left = 146.0
+offset_top = 541.0
+offset_right = 244.0
+offset_bottom = 639.0
+mouse_default_cursor_shape = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_xuqd3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_knap_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_knap_pressed")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_xuqd3")
+
+[node name="Blåtfelt3" type="Sprite2D" parent="."]
+position = Vector2(195.531, 591.75)
+scale = Vector2(0.296624, 0.292781)
+texture = ExtResource("6_8jeus")
+
+[node name="Blåtfelt4" type="Sprite2D" parent="."]
+position = Vector2(56.5, 590.25)
+scale = Vector2(0.291444, 0.295454)
+texture = ExtResource("6_8jeus")
+
+[node name="valgt_karakter" type="Sprite2D" parent="."]
+position = Vector2(55, 590)
+
+[node name="valgt_karakter_2" type="Sprite2D" parent="."]
+position = Vector2(193, 590)
+
+[node name="Menuknap" type="Sprite2D" parent="."]
+position = Vector2(1102, 49)
+scale = Vector2(0.314171, 0.315508)
+texture = ExtResource("7_p2mn")
+
+[node name="Button" type="Button" parent="Menuknap"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+offset_left = -140.0
+offset_top = -146.0
+offset_right = 153.0
+offset_bottom = 149.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_p2")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+process_mode = 3
+
+[node name="PauseMenu" type="Panel" parent="CanvasLayer"]
+unique_name_in_owner = true
+visible = false
+offset_left = 426.0
+offset_top = 146.0
+offset_right = 726.0
+offset_bottom = 459.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pause_panel")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PauseMenu"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="TitelLabel" type="Label" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 28
+text = "Menu"
+horizontal_alignment = 1
+
+[node name="FortsætKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_p2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pause_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pause_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pause_btn_normal")
+text = "Fortsæt"
+
+[node name="AfslutKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_p2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pause_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pause_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pause_btn_normal")
+text = "Afslut level"
+
+[node name="GenstartKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_p2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pause_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pause_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pause_btn_normal")
+text = "Genstart spil"
+
+[node name="FilosofiGuideKnap" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_p2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pause_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pause_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pause_btn_normal")
+text = "Filosofi Guide"
+
+[node name="GuidePanel" type="Panel" parent="CanvasLayer"]
+visible = false
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 1112.0
+offset_bottom = 628.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_guide")
+
+[node name="GuideTitel" type="Label" parent="CanvasLayer/GuidePanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 900.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.9, 0.72, 0.15, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 28
+text = "Filosofi Guide"
+
+[node name="LukGuideKnap" type="Button" parent="CanvasLayer/GuidePanel"]
+layout_mode = 0
+offset_left = 970.0
+offset_top = 10.0
+offset_right = 1060.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(0.9, 0.72, 0.15, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 20
+text = "Luk"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CanvasLayer/GuidePanel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 62.0
+offset_right = 1062.0
+offset_bottom = 598.0
+horizontal_scroll_mode = 0
+
+[node name="GuideTekst" type="RichTextLabel" parent="CanvasLayer/GuidePanel/ScrollContainer"]
+custom_minimum_size = Vector2(1040, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/normal_font = ExtResource("10_odeeq")
+theme_override_font_sizes/normal_font_size = 18
+bbcode_enabled = true
+text = "[color=#e8b828]Olivia - Dydsetik[/color]
+Moral handler om at udvikle gode karaktertræk og dyder. Det rigtige valg er det en dydig person ville tage, retfærdigt, modigt og klogt.
+
+[color=#e8b828]Oskar - Nihilisme[/color]
+Ingenting har iboende mening eller værdi. Moral er en menneskeskabt illusion, Oskar ser ingen grund til at foretrække ét udfald frem for et andet.
+
+[color=#e8b828]Octavian - Baby (fremtidigt mord)[/color]
+Octavian er et uskyldigt barn, der endnu ikke forstår etik. Men du ved, at han i fremtiden vil tage livet af to andre. Hvad vejer mest, uskyld nu eller konsekvenser siden?
+
+[color=#e8b828]Annabella - Nytteetik[/color]
+Det rigtige valg maksimerer den samlede velfærd for flest mulige. Annabella ville vælge det udfald, der gavner flest, uanset hvem det rammer.
+
+[color=#e8b828]John - Kristendom[/color]
+Hvert menneskeliv er helligt og skabt i Guds billede. Næstekærlighed og tilgivelse er centrale dyder, man skal elske sin næste, også sin fjende.
+
+[color=#e8b828]Xiang - Buddhisme[/color]
+Målet er at mindske lidelse for alle levende væsener. Xiang søger medfølelse og indre ro fremfor personlig vinding eller hævn.
+
+[color=#e8b828]Mei - Solipsisme[/color]
+Kun ens egen bevidsthed er sikker på at eksistere. Andre menneskers indre liv kan ikke bevises. Mei er den eneste virkelighed hun kender med sikkerhed.
+
+[color=#e8b828]Børge - Pligtetik[/color]
+Moral handler om at følge universelle pligter, uanset konsekvenserne. Børge handler efter hvad der er pligtmæssigt rigtigt, ikke blot hvad der er nyttigt.
+
+[color=#e8b828]William - Machivellisme[/color]
+Magt og egennytte retfærdiggør alle midler. William er racist og handler pragmatisk for at fremme sine egne interesser, uden moralske skrupler.
+
+[color=#e8b828]Jens - Islam[/color]
+Guds vilje og islamisk lov guider alle handlinger. Solidaritet med trosfæller og barmhjertighed over for andre er centrale værdier.
+
+[color=#e8b828]Josefine - Radikal determinisme[/color]
+Alt er forudbestemt af årsag og virkning, fri vilje er en illusion. Josefine ser sine handlinger som uundgåelige konsekvenser af forudgående årsager.
+
+[color=#e8b828]Ellinor - Islamistisk ekstremisme[/color]
+En yderliggående tolkning af islam, der retfærdiggør vold og ekstreme handlinger for ideologiske mål. Ellinor er overbevist om sin sags retfærdighed.
+
+[color=#e8b828]Lautaro - Jødedom[/color]
+En religiøs og kulturel tradition med fokus på tora, etiske pligter og fællesskab. Lautaro bærer en arv med tusinders af års moralfilosofi."
+fit_content = true
+scroll_active = false
+
+[node name="IntroOverlay" type="ColorRect" parent="CanvasLayer"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.65)
+
+[node name="IntroPanel" type="Panel" parent="CanvasLayer/IntroOverlay"]
+layout_mode = 0
+offset_left = 226.0
+offset_top = 128.0
+offset_right = 926.0
+offset_bottom = 520.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pause_panel")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/IntroOverlay/IntroPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = 24.0
+offset_right = -32.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="TitelLabel" type="Label" parent="CanvasLayer/IntroOverlay/IntroPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.72, 0.15, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 24
+text = "Forstå dilemmaet"
+horizontal_alignment = 1
+
+[node name="TekstLabel" type="Label" parent="CanvasLayer/IntroOverlay/IntroPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 16
+text = "Du vælger ikke selv, karaktererne handler ud fra deres filosofiske overbevisning.  Klik på en af karaktererne forneden for at aktivere deres ideologi. Det er filosofien, ikke dig, der afgør hvad der sker. når du kan kun vælge en karakter en gang så vær opmærsom på at den karakter du nu vælger, ikke er med næste gang.
+
+Karaktererne i bunden overlevede det forrige dilemma. De er med her for at vise, hvad der sker med dem du har reddet på lang sigt, og konsekvenserne af deres ideologier. "
+autowrap_mode = 3
+
+[node name="ForståetKnap" type="Button" parent="CanvasLayer/IntroOverlay/IntroPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/focus = SubResource("StyleBoxEmpty_p2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pause_btn_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pause_btn_pressed")
+theme_override_styles/normal = SubResource("StyleBoxFlat_pause_btn_normal")
+text = "Forstået"
+
+[node name="Togflipper" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(521, 484)
+scale = Vector2(0.404615, 0.6)
+texture = ExtResource("8_xuqd3")
+
+[node name="Blåtfelt2" type="Sprite2D" parent="."]
+position = Vector2(483, 593)
+scale = Vector2(0.301875, 0.297678)
+texture = ExtResource("6_8jeus")
+
+[node name="Label" type="Label" parent="Blåtfelt2"]
+offset_left = -108.0
+offset_top = -73.0
+offset_right = 154.0
+offset_bottom = 112.0
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 100
+text = "Tom"
+
+[node name="Blåtfelt" type="Sprite2D" parent="."]
+position = Vector2(339, 592)
+scale = Vector2(0.308155, 0.293449)
+texture = ExtResource("6_8jeus")
+
+[node name="Label" type="Label" parent="Blåtfelt"]
+offset_left = -113.579
+offset_top = -71.5627
+offset_right = 142.421
+offset_bottom = 81.4373
+theme_override_colors/font_color = Color(0.615686, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_odeeq")
+theme_override_font_sizes/font_size = 100
+text = "Tom"
+
+[node name="Ka1" type="Sprite2D" parent="."]
+position = Vector2(251, 219)
+rotation = -0.479966
+scale = Vector2(0.835652, 0.764771)
+texture = ExtResource("11_ib6vf")
+
+[node name="Rope2" type="Sprite2D" parent="Ka1"]
+position = Vector2(5.19031, 27.9892)
+rotation = 0.00190781
+scale = Vector2(1.15697, 1.19498)
+skew = -0.000309944
+texture = ExtResource("24_6ve56")
+
+[node name="Ka2" type="Sprite2D" parent="."]
+position = Vector2(334, 182)
+rotation = -0.479966
+scale = Vector2(0.641198, 0.690679)
+texture = ExtResource("12_rgwel")
+
+[node name="Rope" type="Sprite2D" parent="Ka2"]
+position = Vector2(3.71979, 33.641)
+scale = Vector2(0.977765, 0.83128)
+texture = ExtResource("24_6ve56")
+
+[node name="Ka3" type="Sprite2D" parent="."]
+position = Vector2(281, 84)
+rotation = -0.359538
+scale = Vector2(0.631321, 0.706472)
+texture = ExtResource("13_cqs88")
+
+[node name="Rope3" type="Sprite2D" parent="Ka3"]
+position = Vector2(4.55899, 38.2854)
+scale = Vector2(1.04281, 1.20169)
+texture = ExtResource("24_6ve56")
+
+[node name="Blood_animation_1" type="AnimatedSprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.772549)
+position = Vector2(245, 217)
+scale = Vector2(1.14063, 1.16797)
+sprite_frames = SubResource("SpriteFrames_blood")
+frame = 9
+frame_progress = 1.0
+
+[node name="Blood_animation_2" type="AnimatedSprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.729412)
+position = Vector2(339, 185)
+scale = Vector2(1.12626, 1.09408)
+sprite_frames = SubResource("SpriteFrames_blood")
+frame = 9
+frame_progress = 1.0
+
+[node name="Blood_animation_3" type="AnimatedSprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.760784)
+position = Vector2(283, 73)
+scale = Vector2(1.29004, 1.20815)
+sprite_frames = SubResource("SpriteFrames_blood")
+frame = 9
+frame_progress = 1.0
+
+[node name="Path1" type="Path2D" parent="."]
+position = Vector2(-11, -16)
+curve = SubResource("Curve2D_ougo3")
+
+[node name="PathFollow1" type="PathFollow2D" parent="Path1"]
+unique_name_in_owner = true
+position = Vector2(818, 952)
+rotation = -1.55569
+scale = Vector2(2.49671, 2.53037)
+skew = 0.00198901
+loop = false
+script = ExtResource("5_xuqd3")
+speed = 0.15
+
+[node name="Train2" type="Sprite2D" parent="Path1/PathFollow1"]
+position = Vector2(-3.5135, -2.68424)
+scale = Vector2(1.01661, 1.05924)
+texture = ExtResource("24_1rqop")
+
+[node name="Area2D" type="Area2D" parent="Path1/PathFollow1/Train2"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Path1/PathFollow1/Train2/Area2D"]
+visible = false
+position = Vector2(-1.67218, 0.946198)
+shape = SubResource("RectangleShape2D_7ryvb")
+
+[node name="Path2" type="Path2D" parent="."]
+position = Vector2(705, 858)
+scale = Vector2(2.53056, 2.49653)
+curve = SubResource("Curve2D_odeeq")
+
+[node name="PathFollow2" type="PathFollow2D" parent="Path2"]
+unique_name_in_owner = true
+position = Vector2(41.0976, 35.6495)
+rotation = -1.60451
+loop = false
+script = ExtResource("3_fie1f")
+speed = 0.15
+
+[node name="Train2" type="Sprite2D" parent="Path2/PathFollow2"]
+position = Vector2(0.237957, -4.92676)
+scale = Vector2(1.02401, 1.13056)
+texture = ExtResource("24_1rqop")
+
+[node name="Lever_animation" type="AnimatedSprite2D" parent="."]
+position = Vector2(686, 617)
+scale = Vector2(0.786765, 0.847341)
+sprite_frames = SubResource("SpriteFrames_h5mtn")
+animation = &"leveranimation"
+
+[connection signal="timeout" from="NedtællingTimer" to="." method="_on_timer_udløbet"]
